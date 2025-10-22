@@ -1,0 +1,10 @@
+.vscode
+build
+Temp
+UserSettings
+Logs
+Library
+Assembly-CSharp.csproj
+Packages
+ProjectSettings
+game-of-life.sln
